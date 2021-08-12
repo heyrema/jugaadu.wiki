@@ -1,5 +1,5 @@
 # Home
-Welcome to the Rema Wiki!
+Welcome to the Jugaadu Rema Wiki!
 
 [Rema](https://github.com/paramsiddharth/rema) is a powerful and scalable certificate generation and management system for individuals, businesses, and organizations.
 

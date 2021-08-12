@@ -16,6 +16,7 @@ documentation and get started with your first issue.
 
 ## Index
 1. [[Development Setup]] : All about setting up the development environment for Jugaadu Rema.
+2. [[Command-Line Interface]] : The Jugaadu Rema CLI and how to use it for certificate generation.
 
 The following topics are linked to the original Rema wiki.
 1. [Templates](https://github.com/paramsiddharth/rema/wiki/Templates) : The concept of templates and how they can be used to generate certificates.

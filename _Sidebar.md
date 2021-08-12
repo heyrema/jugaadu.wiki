@@ -3,6 +3,7 @@
 ## Setup
 - [[Development Setup]]
 ## Usage
+- [[The Static Build]]
 - [[Command-Line Interface]]
 
 # From Rema's wiki

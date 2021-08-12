@@ -27,6 +27,20 @@ npm ci
 
 If successful, you can proceed to the next step.
 
+## Starting Jugaadu Rema in Development Mode
+This procedure is relevant only for developing Jugaadu Rema's UI.
+
+Jugaadu Rema runs on port 8081 by default. To use a custom port, use the PORT environment variable.
+```bash
+# For development, listening to code-changes
+npm run dev
+
+# For production, not suggested for development
+npm start
+```
+
+Atiuttam! Jugaadu Rema is up and running on http://localhost:8081.
+
 ## Using Jugaadu Rema's CLI
 Clone the Jugaadu Rema source code, navigate to the `src` directory and symbolically
 link the package for global usage.

@@ -5,7 +5,7 @@
 ## Usage
 - [[Command-Line Interface]]
 
-# Rema
+# From Rema's wiki
 ## Templates
 - [Templates](https://github.com/paramsiddharth/rema/wiki/Templates)
 ## Certificates

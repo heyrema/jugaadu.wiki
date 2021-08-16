@@ -1,6 +1,7 @@
 # Index
 - [[Home]]
 ## Setup
+- [[Execution]]
 - [[Development Setup]]
 ## Usage
 - [[The Static Build]]
